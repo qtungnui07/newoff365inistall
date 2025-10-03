@@ -1,0 +1,1 @@
+scr chi co files voi apps.py thoi nhe

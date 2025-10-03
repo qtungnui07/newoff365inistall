@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<Configuration>
+  <Add OfficeClientEdition="64" Channel="CurrentChannel" ForceUpgrade="True" MigrateArch="True" AllowCdnFallback="True">
+    <Product ID="O365ProPlusRetail">
+      <Language ID="en-us"/>
+      <Language ID="MatchPreviousMSI"/>
+      <ExcludeApp ID="Outlook"/>
+      <ExcludeApp ID="OneNote"/>
+      <ExcludeApp ID="Publisher"/>
+      <ExcludeApp ID="Teams"/>
+      <ExcludeApp ID="Lync"/>
+      <ExcludeApp ID="Groove"/>
+      <ExcludeApp ID="OneDrive"/>
+    </Product>
+  </Add>
+  <Display AcceptEULA="True"/>
+  <Property Name="FORCEAPPSHUTDOWN" Value="TRUE"/>
+  <Updates Channel="CurrentChannel"/>
+  <RemoveMSI/>
+  <Extend DownloadFirst="true" CreateShortcuts="true"/>
+</Configuration>
